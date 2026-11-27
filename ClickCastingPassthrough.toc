@@ -5,7 +5,5 @@
 ## IconTexture: Interface\AddOns\ClickCastingPassthrough\icon.jpg
 ## SavedVariables: ClickCastingPassthroughGlobalDB
 ## SavedVariablesPerCharacter: ClickCastingPassthroughCharacterDB
-## X-Wago-ID: 7nGv2eGx
-## X-Curse-Project-ID: 504658
 
 main.lua

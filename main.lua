@@ -1,6 +1,6 @@
 local __name, __exports = ...
 
-local debugMode = true
+local debugMode = false
 local frames = {}
 
 function setupPassthrough(frame, width, height, x, y)
