@@ -1,0 +1,11 @@
+## Interface: 120100, 16001
+## Author: Giovanni Cavallo "z0fa"
+## Version: @project-version@
+## Title: ClickCastingPassthrough
+## IconTexture: Interface\AddOns\ClickCastingPassthrough\icon.jpg
+## SavedVariables: ClickCastingPassthroughGlobalDB
+## SavedVariablesPerCharacter: ClickCastingPassthroughCharacterDB
+## X-Wago-ID: 7nGv2eGx
+## X-Curse-Project-ID: 504658
+
+main.lua
