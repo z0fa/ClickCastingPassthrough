@@ -39,6 +39,21 @@ RegisterNewSlashCommand(
         f.texture:SetShown(debugMode)
       end
 
+      -- if debugMode and EditModeManagerFrame.editModeActive then
+      --   local frames = EditModeManagerFrame.registeredSystemFrames;
+      --   for _, f in ipairs(frames) do
+      --     f.Selection:Hide()
+      --   end
+      --   EditModeManagerFrame:SetAlpha(0)
+      --   MainActionBar.EndCaps:Hide()
+      --   DamageMeter:SetShown(false)
+      --   ClickBindingFrame_LoadUI()
+      --   ClickBindingFrame:Show()
+      --   ClickBindingFrame:ClearAllPoints()
+      --   ClickBindingFrame:SetPoint("TOPLEFT", 300, -14)
+      --   PlayerSpellsFrame:Hide()
+      -- end
+
       return log("Debug mode is now " .. (debugMode and "ON" or "OFF"))
     end
 
@@ -60,6 +75,7 @@ end
 
 for i = 1, 5 do
   setupPassthrough(_G["CompactPartyFrameMember" .. i], 20, 20, 0, 0)
+  setupPassthrough(_G["Boss" .. i .. "TargetFrame"], 20, 20, 60, -35)
 end
 
 hooksecurefunc(
